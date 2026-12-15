@@ -1,0 +1,35 @@
+The enhanced README includes:
+- Research overview and objectives
+- Simulation methodology
+- Installation and execution instructions
+- Comparative performance results
+- Deep Q-Network (DQN) benchmarking
+- Dataset information and attribution
+- Repository structure
+- Reproducibility and integrity verification
+- Research limitations
+
+sage-ris
+reconfigurable-intelligent-surface
+wireless-communication
+internet-of-things
+uav-communication
+deep-reinforcement-learning
+deep-q-network
+packet-scheduling
+energy-efficiency
+resource-allocation
+wireless-networks
+python
+network-simulation
+reproducible-research
+
+
+| Field | Recommendation |
+|---|---|
+| Repository name | SAGE-RIS-Reproducibility |
+| Visibility | Public, subject to journal anonymity requirements |
+| Add README | No, already included |
+| License | MIT for original code, subject to author approval |
+| Release version | v1.0.0 |
+| Commit message | Initial release of the SAGE-RIS simulation and reproducibility framework |
